@@ -63,4 +63,11 @@
     <value key="x-appcenter-color-primary-text">#000000</value>
     <value key="x-appcenter-suggested-price">0</value>
   </custom>
+  <keywords>
+    <keyword>local kubernetes cluster manager</keyword>
+    <keyword>k3d app</keyword>
+    <keyword>cluster management tool</keyword>
+    <keyword>quick kubernetes deployment</keyword>
+    <keyword>beginner kubernetes solution</keyword>
+  </keywords>
 </component>
